@@ -1,0 +1,4 @@
+cord_uid,sha,source_x,title,doi,pmcid,pubmed_id,license,abstract,publish_time,authors,journal,mag_id,who_covidence_id,arxiv_id,pdf_json_files,pmc_json_files,url,s2_id
+abc123,,PMC,COVID-19 and its impact,10.1016/j.test.2020.01.001,PMC123456,12345678,cc_by,This paper discusses COVID-19 impacts.,2020-03-15,Smith J,Journal of Virology,,,,,,http://example.com/paper1,111111
+def456,,Elsevier,SARS-CoV-2 transmission dynamics,10.1002/jmv.12345,,,cc_by_nc,Study on virus transmission patterns.,2020-04-10,Doe J; Lee K,Journal of Medical Virology,,,,,,http://example.com/paper2,222222
+ghi789,,WHO,Epidemiology of coronavirus,10.1038/s41586-020-2012-7,PMC987654,98765432,cc0,Epidemiological findings for COVID-19.,2020-05-01,Garcia L,Nature,,,,,,http://example.com/paper3,333333
